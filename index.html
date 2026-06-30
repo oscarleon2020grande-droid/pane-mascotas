@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Panel Administrador</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>
+<i class="fa-solid fa-store"></i>
+Mi Tienda
+</h2>
+
+<ul>
+
+<li class="activo">
+<i class="fa-solid fa-box"></i>
+Productos
+</li>
+
+<li>
+<i class="fa-solid fa-layer-group"></i>
+Secciones
+</li>
+
+<li>
+<i class="fa-solid fa-tags"></i>
+Promociones
+</li>
+
+</ul>
+
+</div>
+
+<div class="contenido">
+
+<header>
+
+<h1>Administrador</h1>
+
+<button id="btnNuevo">
+
+<i class="fa-solid fa-plus"></i>
+
+Nuevo Producto
+
+</button>
+
+</header>
+<div class="topbar">
+
+<input
+type="text"
+id="buscar"
+placeholder="Buscar producto...">
+
+<div class="estadisticas">
+
+<div class="card">
+
+<h2 id="totalProductos">0</h2>
+
+<p>Productos</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="totalOfertas">0</h2>
+
+<p>Ofertas</p>
+
+</div>
+
+</div>
+
+</div>
+<div class="tabla">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Imagen</th>
+
+<th>Nombre</th>
+
+<th>Categoría</th>
+
+<th>Precio</th>
+
+<th>Stock</th>
+
+<th>Acciones</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tablaProductos">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<!-- Modal -->
+
+<div class="modal" id="modal">
+
+<div class="modal-contenido">
+
+<h2 id="tituloModal">
+
+Nuevo Producto
+
+</h2>
+
+<form id="formProducto">
+
+<input
+type="text"
+id="nombre"
+placeholder="Nombre"
+required>
+
+<textarea
+id="descripcion"
+placeholder="Descripción"></textarea>
+
+<input
+type="number"
+id="precio"
+placeholder="Precio"
+required>
+
+<input
+type="number"
+id="precioAnterior"
+placeholder="Precio Anterior">
+
+<input
+type="number"
+id="stock"
+placeholder="Stock">
+
+<select id="categoria">
+
+<option>Perros</option>
+
+<option>Gatos</option>
+
+<option>Peces</option>
+
+<option>Aves</option>
+
+<option>Roedores</option>
+
+</select>
+
+<input
+type="file"
+id="imagen">
+<img id="preview"
+src=""
+style="
+width:180px;
+display:none;
+margin:auto;
+border-radius:10px;">
+<label>
+
+<input
+type="checkbox"
+id="oferta">
+
+Producto en oferta
+
+</label>
+
+<div class="botones">
+
+<button
+type="submit">
+
+Guardar
+
+</button>
+
+<button
+type="button"
+id="cerrar">
+
+Cancelar
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+
+</html>
